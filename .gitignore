@@ -4,3 +4,5 @@ composer.lock
 .DS_Store
 Thumbs.db
 .idea
+config.bat
+node_modules
